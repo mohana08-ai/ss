@@ -1,0 +1,5 @@
+{
+  "name": " Smart Slot",
+  "description": "An intelligent application to automate the generation of optimized, clash-free timetables for educational institutions. Input teachers, subjects, and constraints to create a balanced schedule.",
+  "requestFramePermissions": []
+}
